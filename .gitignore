@@ -1,22 +1,12 @@
-# Python
+# Python and Jupyter
 .venv/
 venv/
 __pycache__/
-idlcv_test
-/dtu
+
+# Local configuration
+.env
+.env.*
+!.env.example
 
 # Jupyter
 .ipynb_checkpoints
-
-# Environment files
-.env
-env
-
-# local logs
-run.log
-
-# Project 2
-project2/cache/
-datasets/ucf101_noleakage/
-*.zip
-project2/results/runs/
